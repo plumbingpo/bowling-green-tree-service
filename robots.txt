@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bowlinggreentreeguys.com/sitemap.xml
